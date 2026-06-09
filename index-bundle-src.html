@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Karbala Governorate — Official Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=5" />
+<link rel="stylesheet" href="styles-v2-extra.css?v=1" />
+<template id="__bundler_thumbnail" data-bg-color="#0a0e1f">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="g" cx="50%" cy="55%" r="55%">
+        <stop offset="0%" stop-color="#1a2350"/>
+        <stop offset="100%" stop-color="#0a0e1f"/>
+      </radialGradient>
+    </defs>
+    <rect width="1200" height="800" fill="url(#g)"/>
+    <!-- Decorative ring -->
+    <circle cx="600" cy="400" r="220" fill="none" stroke="#e8c878" stroke-width="2" opacity=".35"/>
+    <circle cx="600" cy="400" r="180" fill="none" stroke="#e8c878" stroke-width="1" opacity=".5"/>
+    <!-- Stylized dome silhouette -->
+    <g fill="#e8c878">
+      <path d="M600 260 C 540 260, 510 320, 510 380 L 690 380 C 690 320, 660 260, 600 260 Z" opacity=".95"/>
+      <rect x="595" y="220" width="10" height="50"/>
+      <circle cx="600" cy="218" r="7"/>
+      <rect x="510" y="380" width="180" height="14"/>
+      <!-- Minarets -->
+      <rect x="470" y="300" width="14" height="100" rx="3"/>
+      <circle cx="477" cy="296" r="9"/>
+      <rect x="716" y="300" width="14" height="100" rx="3"/>
+      <circle cx="723" cy="296" r="9"/>
+    </g>
+    <!-- Title -->
+    <text x="600" y="500" text-anchor="middle" fill="#f4ead6" font-family="Cormorant Garamond, serif" font-style="italic" font-size="56" font-weight="500">Karbala</text>
+    <text x="600" y="540" text-anchor="middle" fill="#e8c878" font-family="Cormorant Garamond, serif" font-size="18" letter-spacing="6">HOLY GOVERNORATE</text>
+  </svg>
+</template>
+</head>
+<body>
+
+<!-- =================== PRELOADER =================== -->
+<div class="preloader" id="preloader">
+  <canvas></canvas>
+  <div class="pl-inner">
+    <div class="pl-logo"><img src="img/karbala-logo.webp" alt="" /></div>
+    <div class="pl-bismillah">In the Name of God</div>
+    <div class="pl-progress"><span></span></div>
+    <div class="pl-pct">000 / 100</div>
+  </div>
+</div>
+
+<!-- =================== ACCESSIBILITY =================== -->
+<button class="a11y-fab magnetic" id="a11yFab" aria-label="Accessibility">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="4" r="2"/><path d="M5 8h14M12 8v8M9 22l3-6 3 6"/></svg>
+</button>
+<aside class="a11y-panel" id="a11yPanel">
+  <h4>Display & Access</h4>
+  <div class="a11y-row"><label>Theme</label><div class="a11y-btns"><button data-theme-set="" class="active">Dark</button><button data-theme-set="light">Light</button><button data-theme-set="sepia">Sepia</button></div></div>
+  <div class="a11y-row"><label>Font Size</label><div class="a11y-btns"><button data-fontsize-set="" class="active">A</button><button data-fontsize-set="lg">A+</button><button data-fontsize-set="xl">A++</button></div></div>
+  <div class="a11y-row"><label>High Contrast</label><div class="a11y-btns"><label style="display:flex;gap:6px;align-items:center;"><input type="checkbox" id="contrastToggle" /></label></div></div>
+</aside>
+
+<!-- =================== CHATBOT =================== -->
+<button class="chatbot-fab magnetic" id="chatFab" aria-label="Chat">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+</button>
+<div class="chatbot" id="chatbot">
+  <div class="head">
+    <div class="avatar">K</div>
+    <div><div class="name">Karbala Assistant</div><div class="status">Online</div></div>
+    <button class="close" aria-label="close">×</button>
+  </div>
+  <div class="body"></div>
+  <div class="quick-replies">
+    <button>How do I get a building permit?</button>
+    <button>Visiting hours of the shrines</button>
+    <button>Contact the Governor</button>
+  </div>
+  <div class="foot">
+    <input type="text" placeholder="Type a message…" />
+    <button aria-label="send"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></button>
+  </div>
+</div>
+
+<!-- =================== LIGHTBOX =================== -->
+<div class="lightbox" id="lightbox">
+  <button class="close" aria-label="close"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  <button class="nav prev"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+  <button class="nav next"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+  <img alt="" />
+</div>
+
+<!-- =================== TOP BAR =================== -->
+<header class="topbar" id="topbar">
+  <div class="container row">
+    <a href="#top" class="brand">
+      <span class="kb-logo">
+        <span class="ray"></span>
+        <span class="ring r1"></span>
+        <span class="ring r2"></span>
+        <span class="ring r3"></span>
+        <img class="logo-img" src="img/karbala-logo.webp" alt="Karbala crest" />
+      </span>
+      <span class="name">
+        <span class="ar">Karbala</span>
+        <span class="sub">Holy Governorate · Official</span>
+      </span>
+    </a>
+
+    <nav class="primary">
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#tourism">Pilgrimage</a>
+      <a href="#departments">Departments</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="live-strip" aria-label="Live">
+      <span class="live-pill">LIVE</span>
+      <span class="dot"></span>
+      <span id="liveClock">--:--:--</span>
+      <span class="dot"></span>
+      <span id="liveHijri">— AH</span>
+    </div>
+    <a href="#contact" class="topbar-cta magnetic">Citizen Portal →</a>
+  </div>
+</header>
+
+<!-- =================== HERO SLIDER =================== -->
+<section class="hero" id="top">
+  <div class="hero-slides" id="heroSlides">
+
+    <!-- Slide 01 — Sunset shrines -->
+    <article class="slide active" data-label="Sacred Heart">
+      <div class="slide-bg" style="background-image:url('img/shrine-sunset.webp');"></div>
+      <div class="slide-content">
+        <div class="slide-inner">
+          <div class="hero-eyebrow"><span class="num">01 / 04</span><span>The Sacred Heart of Iraq</span></div>
+          <h1 class="hero-title">
+            Karbala<span class="italic">— a city that breathes</span>
+            <span class="small">faith, memory & enduring history.</span>
+          </h1>
+          <p class="hero-quote">"Where the horizon kneels at twilight, and the domes answer with light."</p>
+          <div class="hero-actions">
+            <a href="#about" class="btn primary">
+              <span>Discover Karbala</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#services" class="btn ghost"><span>Citizen Services</span></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Slide 02 — Golden domes night -->
+    <article class="slide" data-label="Golden Domes">
+      <div class="slide-bg" style="background-image:url('img/shrine-night.jpg'); background-position:center 30%;"></div>
+      <div class="slide-content">
+        <div class="slide-inner">
+          <div class="hero-eyebrow"><span class="num">02 / 04</span><span>The Two Sacred Shrines</span></div>
+          <h1 class="hero-title">
+            A skyline of <span class="italic">light</span>
+            <span class="small">welcoming twenty million pilgrims a year.</span>
+          </h1>
+          <p class="hero-quote">"Every minaret remembers a name. Every dome reflects a sky."</p>
+          <div class="hero-actions">
+            <a href="#tourism" class="btn primary">
+              <span>Plan a Pilgrimage</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Slide 03 — Black flag -->
+    <article class="slide" data-label="The Standard">
+      <div class="slide-bg" style="background-image:url('img/dome-flag.jpg'); background-position:center 35%;"></div>
+      <div class="slide-content">
+        <div class="slide-inner">
+          <div class="hero-eyebrow"><span class="num">03 / 04</span><span>Heritage & Honor</span></div>
+          <h1 class="hero-title">
+            A standard <span class="italic">that never lowers,</span>
+            <span class="small">a story etched into the world's conscience.</span>
+          </h1>
+          <p class="hero-quote">"Heritage is not what we keep — it is what we keep alive."</p>
+          <div class="hero-actions">
+            <a href="#about" class="btn primary">
+              <span>Our Story</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Slide 04 — Modern city -->
+    <article class="slide" data-label="A Living City">
+      <div class="slide-bg" style="background-image:url('img/city-street.jpg');"></div>
+      <div class="slide-content">
+        <div class="slide-inner">
+          <div class="hero-eyebrow"><span class="num">04 / 04</span><span>A City Reborn</span></div>
+          <h1 class="hero-title">
+            Tomorrow, <span class="italic">written in light.</span>
+            <span class="small">247 active projects shaping a modern Karbala.</span>
+          </h1>
+          <p class="hero-quote">"We build for the pilgrim, the citizen, the child not yet born."</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">
+              <span>Explore Projects</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <canvas class="particles" id="particles"></canvas>
+
+  <!-- thumbs -->
+  <div class="slide-thumbs" id="slideThumbs">
+    <button class="active" data-i="0"><span>01</span><span class="dot"></span><span>Sacred Heart</span></button>
+    <button data-i="1"><span>02</span><span class="dot"></span><span>Golden Domes</span></button>
+    <button data-i="2"><span>03</span><span class="dot"></span><span>The Standard</span></button>
+    <button data-i="3"><span>04</span><span class="dot"></span><span>Living City</span></button>
+  </div>
+
+  <div class="slide-counter">
+    <span class="now" id="slideNow">01</span>
+    <span class="bar"><span></span></span>
+    <span>04</span>
+  </div>
+
+  <div class="slide-nav next">
+    <button id="slidePrev" aria-label="prev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+    <button id="slideNext" aria-label="next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+  </div>
+
+  <div class="scroll-cue">SCROLL —</div>
+</section>
+
+<!-- =================== TICKER =================== -->
+<div class="ticker">
+  <div class="container" style="position:relative;">
+    <span class="label"><span class="pulse"></span><span>Live</span></span>
+    <div class="ticker-track">
+      <span>Phase II of Husayniyah infrastructure development launched</span>
+      <span>200-bed specialty hospital opens in the city center</span>
+      <span>12 new schools completed under the 2026 plan</span>
+      <span>International economic cooperation agreement signed</span>
+      <span>Phase II of Husayniyah infrastructure development launched</span>
+      <span>200-bed specialty hospital opens in the city center</span>
+      <span>12 new schools completed under the 2026 plan</span>
+      <span>International economic cooperation agreement signed</span>
+    </div>
+  </div>
+</div>
+
+<!-- =================== STATS =================== -->
+<section class="stats" id="stats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">By the Numbers</span>
+      <h2 class="section-title">Measured progress, <em>tangible service</em></h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 L4 7 v10 L12 22 L20 17 V7 Z"/></svg></div>
+        <div class="num"><span data-count="5034">0</span><span class="suffix">km²</span></div>
+        <div class="label">Total Area</div>
+      </div>
+      <div class="stat reveal delay-1">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5"/></svg></div>
+        <div class="num"><span data-count="1490">0</span><span class="suffix">K</span></div>
+        <div class="label">Population</div>
+      </div>
+      <div class="stat reveal delay-2">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V8l9-5 9 5v13"/></svg></div>
+        <div class="num"><span data-count="247">0</span><span class="suffix">+</span></div>
+        <div class="label">Active Projects</div>
+      </div>
+      <div class="stat reveal delay-3">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg></div>
+        <div class="num"><span data-count="20">0</span><span class="suffix">M</span></div>
+        <div class="label">Pilgrims / Year</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== NEWS =================== -->
+<section id="news" class="bg-night-2">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Latest Updates</span>
+      <h2 class="section-title">News & <em>events</em></h2>
+    </div>
+    <div class="news-grid">
+      <article class="news-card feature reveal">
+        <div class="img"><div class="img-bg" style="background-image:url('img/shrine-sunset.webp');"></div></div>
+        <div class="meta"><span class="tag">Featured</span></div>
+        <div class="body">
+          <div class="date">22 April 2026</div>
+          <h3>Governor opens the golden phase of waterfront and shrine connectivity</h3>
+          <p>A 42-hectare master project reshapes the city, linking the two sacred shrines through pedestrian routes, gardens and lighting features.</p>
+          <span class="read"><span>Read more</span><span class="line"></span></span>
+        </div>
+      </article>
+      <article class="news-card reveal delay-1">
+        <div class="img"><div class="img-bg" style="background-image:url('img/highway-night.webp');"></div></div>
+        <div class="meta"><span class="tag">Infrastructure</span></div>
+        <div class="body">
+          <div class="date">18 April 2026</div>
+          <h3>Southern pilgrims' road completed — 32 km</h3>
+          <p>A landmark route serving millions of pilgrims during major seasons.</p>
+          <span class="read"><span>Read more</span><span class="line"></span></span>
+        </div>
+      </article>
+      <article class="news-card reveal delay-2">
+        <div class="img"><div class="img-bg" style="background-image:url('img/garden.webp');"></div></div>
+        <div class="meta"><span class="tag">Environment</span></div>
+        <div class="body">
+          <div class="date">14 April 2026</div>
+          <h3>New green corridors transform the city's avenues</h3>
+          <p>An ongoing greening initiative across the governorate's main thoroughfares.</p>
+          <span class="read"><span>Read more</span><span class="line"></span></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =================== GOVERNOR =================== -->
+<section id="about">
+  <div class="container">
+    <div class="governor">
+      <div class="gov-portrait reveal" id="govPortrait">
+        <div class="halo"></div>
+        <div class="ring-outer"></div>
+        <div class="ring-dash"></div>
+        <div class="ring-solid"></div>
+        <div class="tilt">
+          <div class="img" style="background-image:url('img/governor-meeting.jpg');"></div>
+        </div>
+        <div class="corner-glow"></div>
+        <div class="gloss"></div>
+        <div class="sparkle s1"></div>
+        <div class="sparkle s2"></div>
+        <div class="sparkle s3"></div>
+        <div class="stamp">
+          <span class="inner-text">
+            <span style="font-size:9px;letter-spacing:0.3em;display:block;">EST.</span>
+            <span class="num">2019</span>
+            <span style="font-size:9px;display:block;">Governorate</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="gov-content reveal delay-1">
+        <span class="eyebrow">Governor's Address</span>
+        <h2 class="section-title">A vision worthy of <em>this sacred land</em></h2>
+        <blockquote>"Karbala is a trust upon our shoulders. We labor to give her what befits her noble history and her place in the world's conscience — a future that joins the authenticity of the past with the architecture of tomorrow."</blockquote>
+        <div class="signature">
+          <div>
+            <div class="name">Naseef J. Al-Khattabi</div>
+            <div class="title">Governor of Holy Karbala</div>
+          </div>
+          <div class="signature-line"></div>
+          <a href="#contact" class="btn ghost" style="padding:12px 22px;font-size:11px;">
+            <span>Write to the Governor</span>
+            <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== INTERACTIVE MAP =================== -->
+<section id="map" class="kb-map-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">A Living City</span>
+      <h2 class="section-title" data-reveal-words="">Karbala — every place a story</h2>
+      <p class="section-sub">Click any point to discover the city's heart, landmark by landmark.</p>
+    </div>
+    <div class="kb-map reveal">
+      <svg viewBox="0 0 1000 600" preserveAspectRatio="none">
+        <defs>
+          <radialGradient id="mapGlow" cx="50%" cy="40%" r="60%">
+            <stop offset="0%" stop-color="#e8c878" stop-opacity=".18"/>
+            <stop offset="100%" stop-color="#e8c878" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="1000" height="600" fill="url(#mapGlow)"/>
+        <!-- Stylized boundary -->
+        <path d="M120,140 Q280,90 500,120 Q720,90 880,160 Q920,300 880,440 Q720,510 500,490 Q280,510 120,440 Q90,300 120,140 Z"
+              fill="none" stroke="rgba(232,200,120,.35)" stroke-width="1" stroke-dasharray="3 6"/>
+        <!-- Rivers -->
+        <path d="M180,200 Q420,260 620,220 Q780,200 880,280" fill="none" stroke="rgba(120,180,220,.4)" stroke-width="2"/>
+        <path d="M200,420 Q420,360 620,400 Q780,420 880,380" fill="none" stroke="rgba(120,180,220,.4)" stroke-width="2"/>
+        <!-- Roads -->
+        <path d="M120,300 L880,300 M500,120 L500,490" fill="none" stroke="rgba(232,200,120,.15)" stroke-width="1"/>
+        <!-- City labels -->
+        <text x="500" y="310" fill="rgba(232,200,120,.5)" font-size="14" font-family="Cormorant Garamond" font-style="italic" text-anchor="middle">Karbala City</text>
+        <text x="260" y="180" fill="rgba(232,200,120,.4)" font-size="11" font-family="Cormorant Garamond">al-Hindiyah</text>
+        <text x="760" y="450" fill="rgba(232,200,120,.4)" font-size="11" font-family="Cormorant Garamond">'Ayn al-Tamr</text>
+      </svg>
+      <span class="pin" data-k="shrine" style="left:50%;top:50%;"></span>
+      <span class="pin" data-k="hurr" style="left:38%;top:62%;"></span>
+      <span class="pin" data-k="razzaza" style="left:78%;top:38%;"></span>
+      <span class="pin" data-k="market" style="left:54%;top:42%;"></span>
+      <span class="pin" data-k="govt" style="left:46%;top:56%;"></span>
+      <div class="info-panel">
+        <h4>Click a pin to begin</h4>
+        <p>Each marker on this map opens a story — a place, a memory, a piece of Karbala's living heritage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TIMELINE =================== -->
+<section class="tl-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Through the Centuries</span>
+      <h2 class="section-title" data-reveal-words="">A timeline carved in light</h2>
+    </div>
+    <div class="tl-track">
+      <div class="tl-item"><div class="tl-year">61 AH · 680 CE</div><h3 class="tl-title">The Day of Ashura</h3><p class="tl-desc">The events on the plains of Karbala forever consecrate this land in the hearts of millions, transforming it into a beacon of faith and sacrifice.</p></div>
+      <div class="tl-item"><div class="tl-year">1218 AH · 1803 CE</div><h3 class="tl-title">Walls of the Old City</h3><p class="tl-desc">Karbala's historic walls and gates are reinforced, shaping the architecture of pilgrim routes and the sacred precinct that endures to this day.</p></div>
+      <div class="tl-item"><div class="tl-year">1976 CE</div><h3 class="tl-title">Karbala Becomes a Governorate</h3><p class="tl-desc">The Holy Governorate is formally established, uniting Karbala City, al-Hindiyah and 'Ayn al-Tamr under one administration.</p></div>
+      <div class="tl-item"><div class="tl-year">2014 CE</div><h3 class="tl-title">Largest Annual Pilgrimage</h3><p class="tl-desc">Karbala welcomes over 20 million pilgrims for Arba'een — one of the largest peaceful gatherings on Earth.</p></div>
+      <div class="tl-item"><div class="tl-year">Today</div><h3 class="tl-title">A Modern Holy City</h3><p class="tl-desc">A new chapter: digital governance, pilgrim infrastructure, and heritage restoration converge to honor the past while serving every citizen.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== SERVICES (FLIP CARDS) =================== -->
+<section id="services" class="bg-ivory">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">E-Services</span>
+      <h2 class="section-title" data-reveal-words="">Government, closer to you</h2>
+      <p class="section-sub">A unified portal to complete your transactions, securely and without queues. Hover any card to learn more.</p>
+    </div>
+    <div class="services-grid">
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-face front">
+            <div class="num" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(232,200,120,.6);letter-spacing:.15em;margin-bottom:14px;">01 / Service</div>
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 9h18M7 14h4"/></svg></div>
+            <h4>Civil Status</h4>
+            <p>Issue IDs, certificates and civil records, fully online.</p>
+            <span class="flip-cta">Hover to expand →</span>
+          </div>
+          <div class="flip-face back">
+            <div>
+              <h4 style="color:#e8c878;">Civil Status</h4>
+              <ul>
+                <li>National ID & passport renewal</li>
+                <li>Birth & marriage certificates</li>
+                <li>Family book updates</li>
+                <li>Death registration</li>
+              </ul>
+            </div>
+            <a href="#" class="btn">Open service →</a>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-face front">
+            <div class="num" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(232,200,120,.6);letter-spacing:.15em;margin-bottom:14px;">02 / Service</div>
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 21V11l9-7 9 7v10"/></svg></div>
+            <h4>Building Permits</h4>
+            <p>Apply and track permits via a single integrated platform.</p>
+            <span class="flip-cta">Hover to expand →</span>
+          </div>
+          <div class="flip-face back">
+            <div>
+              <h4 style="color:#e8c878;">Building Permits</h4>
+              <ul>
+                <li>Residential & commercial permits</li>
+                <li>Engineering plan review</li>
+                <li>Site inspection booking</li>
+                <li>Real-time status tracking</li>
+              </ul>
+            </div>
+            <a href="#" class="btn">Open service →</a>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-face front">
+            <div class="num" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(232,200,120,.6);letter-spacing:.15em;margin-bottom:14px;">03 / Service</div>
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h4>Appointments</h4>
+            <p>Reserve your slot at any department, no queues required.</p>
+            <span class="flip-cta">Hover to expand →</span>
+          </div>
+          <div class="flip-face back">
+            <div>
+              <h4 style="color:#e8c878;">Appointments</h4>
+              <ul>
+                <li>Same-day & priority slots</li>
+                <li>SMS & email reminders</li>
+                <li>Reschedule with one tap</li>
+                <li>Multi-department booking</li>
+              </ul>
+            </div>
+            <a href="#" class="btn">Open service →</a>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-face front">
+            <div class="num" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(232,200,120,.6);letter-spacing:.15em;margin-bottom:14px;">04 / Service</div>
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M16 21l2 2 4-4"/><path d="M21 11V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h7"/></svg></div>
+            <h4>Complaints</h4>
+            <p>File or follow up with full transparency.</p>
+            <span class="flip-cta">Hover to expand →</span>
+          </div>
+          <div class="flip-face back">
+            <div>
+              <h4 style="color:#e8c878;">Complaints</h4>
+              <ul>
+                <li>Anonymous submissions</li>
+                <li>Photo & video evidence</li>
+                <li>Officer assignment tracking</li>
+                <li>Resolution within 14 days</li>
+              </ul>
+            </div>
+            <a href="#" class="btn">Open service →</a>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-face front">
+            <div class="num" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(232,200,120,.6);letter-spacing:.15em;margin-bottom:14px;">05 / Service</div>
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 3v18"/></svg></div>
+            <h4>Municipal</h4>
+            <p>Maintenance, cleaning and lighting for streets and neighborhoods.</p>
+            <span class="flip-cta">Hover to expand →</span>
+          </div>
+          <div class="flip-face back">
+            <div>
+              <h4 style="color:#e8c878;">Municipal</h4>
+              <ul>
+                <li>Street lighting requests</li>
+                <li>Pothole repair</li>
+                <li>Waste collection schedule</li>
+                <li>Public space upkeep</li>
+              </ul>
+            </div>
+            <a href="#" class="btn">Open service →</a>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-face front">
+            <div class="num" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(232,200,120,.6);letter-spacing:.15em;margin-bottom:14px;">06 / Service</div>
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+            <h4>Benefits</h4>
+            <p>Apply for housing, welfare and social benefits programmes.</p>
+            <span class="flip-cta">Hover to expand →</span>
+          </div>
+          <div class="flip-face back">
+            <div>
+              <h4 style="color:#e8c878;">Benefits</h4>
+              <ul>
+                <li>Housing aid for newlyweds</li>
+                <li>Disability support</li>
+                <li>Widow & orphan stipends</li>
+                <li>Education grants</li>
+              </ul>
+            </div>
+            <a href="#" class="btn">Open service →</a>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-face front">
+            <div class="num" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(232,200,120,.6);letter-spacing:.15em;margin-bottom:14px;">07 / Service</div>
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 2v20M2 12h20"/></svg></div>
+            <h4>Investment</h4>
+            <p>Open opportunities and incentives for entrepreneurs.</p>
+            <span class="flip-cta">Hover to expand →</span>
+          </div>
+          <div class="flip-face back">
+            <div>
+              <h4 style="color:#e8c878;">Investment</h4>
+              <ul>
+                <li>Tax holidays for new ventures</li>
+                <li>Sector-specific grants</li>
+                <li>Free-zone licensing</li>
+                <li>Investor visa fast-track</li>
+              </ul>
+            </div>
+            <a href="#" class="btn">Open service →</a>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-face front">
+            <div class="num" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(232,200,120,.6);letter-spacing:.15em;margin-bottom:14px;">08 / Service</div>
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="2"/><path d="M5 6h14M5 18h14"/></svg></div>
+            <h4>Open Data</h4>
+            <p>Datasets and statistics for researchers, journalists and the public.</p>
+            <span class="flip-cta">Hover to expand →</span>
+          </div>
+          <div class="flip-face back">
+            <div>
+              <h4 style="color:#e8c878;">Open Data</h4>
+              <ul>
+                <li>400+ public datasets</li>
+                <li>API access for developers</li>
+                <li>Live KPI dashboards</li>
+                <li>Open-license documents</li>
+              </ul>
+            </div>
+            <a href="#" class="btn">Open service →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== PROJECTS =================== -->
+<section id="projects" class="bg-night-2">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Projects & Milestones</span>
+      <h2 class="section-title">Building <em>tomorrow,</em> today</h2>
+    </div>
+    <div class="projects-list">
+      <div class="project-row reveal"><div class="idx">01</div><div><h4>Sacred shrines waterfront masterplan</h4><div class="loc">Karbala center · 42 ha</div></div><div><div class="bar"><span style="--p:78%"></span></div><div class="pct">78% — INFRA / URBAN</div></div><div class="budget">IQD 140 B<small>Budget</small></div><div><span class="status exec">Executing</span></div><div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div></div>
+      <div class="project-row reveal"><div class="idx">02</div><div><h4>Karbala Specialty Hospital</h4><div class="loc">Iskan district · 200 beds</div></div><div><div class="bar"><span style="--p:100%"></span></div><div class="pct">100% — HEALTH</div></div><div class="budget">IQD 82 B<small>Budget</small></div><div><span class="status done">Complete</span></div><div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div></div>
+      <div class="project-row reveal"><div class="idx">03</div><div><h4>Southern pilgrims' road</h4><div class="loc">South · 32 km</div></div><div><div class="bar"><span style="--p:92%"></span></div><div class="pct">92% — TRANSPORT</div></div><div class="budget">IQD 64 B<small>Budget</small></div><div><span class="status exec">Executing</span></div><div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div></div>
+      <div class="project-row reveal"><div class="idx">04</div><div><h4>Model housing city</h4><div class="loc">Al-Hurr district · 7,200 units</div></div><div><div class="bar"><span style="--p:45%"></span></div><div class="pct">45% — HOUSING</div></div><div class="budget">IQD 205 B<small>Budget</small></div><div><span class="status exec">Executing</span></div><div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div></div>
+      <div class="project-row reveal"><div class="idx">05</div><div><h4>Water treatment network</h4><div class="loc">4 stations · Euphrates feeders</div></div><div><div class="bar"><span style="--p:18%"></span></div><div class="pct">18% — UTILITIES</div></div><div class="budget">IQD 90 B<small>Budget</small></div><div><span class="status plan">Planning</span></div><div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== ACHIEVEMENTS =================== -->
+<section class="ach-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">By the Numbers</span>
+      <h2 class="section-title" data-reveal-words="">Achievements of the year 2025</h2>
+      <p class="section-sub">A measured look at progress — every figure represents a citizen served, a road paved, a future built.</p>
+    </div>
+    <div class="ach-grid">
+      <div class="ach-card" data-progress="0.92"><div class="ach-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21V11l9-7 9 7v10"/></svg></div><div class="ach-num">312<small>+</small></div><div class="ach-label">Infrastructure Projects</div><div class="ach-bar"></div></div>
+      <div class="ach-card" data-progress="0.86"><div class="ach-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h20M12 2v20"/><circle cx="12" cy="12" r="9"/></svg></div><div class="ach-num">21<small>M</small></div><div class="ach-label">Pilgrims Welcomed</div><div class="ach-bar"></div></div>
+      <div class="ach-card" data-progress="0.78"><div class="ach-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M7 10h10M7 14h6"/></svg></div><div class="ach-num">1.4<small>M</small></div><div class="ach-label">Digital Transactions</div><div class="ach-bar"></div></div>
+      <div class="ach-card" data-progress="0.95"><div class="ach-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><div class="ach-num">98<small>%</small></div><div class="ach-label">Citizen Satisfaction</div><div class="ach-bar"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== BEFORE / AFTER =================== -->
+<section class="ba-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Transformations</span>
+      <h2 class="section-title" data-reveal-words="">From vision to reality</h2>
+      <p class="section-sub">Drag the slider on each project to compare the past with what stands today.</p>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card reveal">
+        <div class="ba">
+          <div class="layer before" style="background-image:url('img/garden.webp');filter:grayscale(.7) sepia(.4) brightness(.7);"></div>
+          <div class="layer after" style="background-image:url('img/park-walkway.webp');"></div>
+          <div class="label before">Before</div>
+          <div class="label after">After</div>
+          <div class="handle"></div>
+        </div>
+        <div class="meta"><h4>The Pilgrim Boulevard</h4><p>From dusty side road to a tree-lined promenade welcoming millions every year.</p></div>
+      </div>
+      <div class="ba-card reveal delay-1">
+        <div class="ba">
+          <div class="layer before" style="background-image:url('img/dome-flag.jpg');filter:grayscale(.6) sepia(.3) brightness(.65);"></div>
+          <div class="layer after" style="background-image:url('img/shrine-sunset.webp');"></div>
+          <div class="label before">Before</div>
+          <div class="label after">After</div>
+          <div class="handle"></div>
+        </div>
+        <div class="meta"><h4>Sacred Precinct Restoration</h4><p>Heritage preservation work returning the precinct to its full ceremonial dignity.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TOURISM =================== -->
+<section id="tourism">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pilgrimage & Heritage</span>
+      <h2 class="section-title">Landmarks that <em>breathe memory</em></h2>
+    </div>
+    <div class="tourism-grid">
+      <div class="tour-tile large reveal"><div class="img" style="background-image:url('img/shrine-sunset.webp');"></div><div class="body"><div class="kind">Heritage · Primary</div><h4>The Two Sacred Shrines</h4><p>The spiritual heart of the city and a destination for pilgrims worldwide.</p></div></div>
+      <div class="tour-tile reveal delay-1"><div class="img" style="background-image:url('img/dome-flag.jpg');"></div><div class="body"><div class="kind">Historical</div><h4>The Standard</h4><p>An eternal symbol.</p></div></div>
+      <div class="tour-tile reveal delay-2"><div class="img" style="background-image:url('img/garden.webp');"></div><div class="body"><div class="kind">Nature</div><h4>Razzaza Lake</h4><p>One of Iraq's largest lakes.</p></div></div>
+      <div class="tour-tile large reveal delay-3"><div class="img" style="background-image:url('img/shrine-night.jpg');"></div><div class="body"><div class="kind">Holy Sites</div><h4>Shrine of Al-Hurr</h4><p>A noble historical landmark — a page of dignity and honor.</p></div></div>
+      <div class="tour-tile reveal delay-2"><div class="img" style="background-image:url('img/park-walkway.webp');"></div><div class="body"><div class="kind">Culture</div><h4>The Rawda Library</h4><p>Rare manuscripts.</p></div></div>
+      <div class="tour-tile reveal delay-3"><div class="img" style="background-image:url('img/palm-street.jpg');"></div><div class="body"><div class="kind">Heritage</div><h4>Khan Al-Nukhayla</h4><p>An Ottoman-era trading inn.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== DEPARTMENTS =================== -->
+<section id="departments" class="bg-night-2">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Affiliated Departments</span>
+      <h2 class="section-title">The administrative <em>network</em></h2>
+    </div>
+    <div class="departments-grid">
+      <div class="dept-card reveal"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V8l9-5 9 5v13"/></svg></div><div><h4>Karbala Municipalities</h4><div class="role">Municipal services & planning</div><span class="ph">+964 32 311 9000</span></div></div>
+      <div class="dept-card reveal delay-1"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 12c0 6-4 10-10 10S2 18 2 12 6 2 12 2"/></svg></div><div><h4>Karbala Health</h4><div class="role">Hospitals & clinics</div><span class="ph">+964 32 311 9100</span></div></div>
+      <div class="dept-card reveal delay-2"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12l10-7 10 7"/></svg></div><div><h4>Education Directorate</h4><div class="role">Public & private schools</div><span class="ph">+964 32 311 9200</span></div></div>
+      <div class="dept-card reveal"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div><div><h4>Roads & Bridges</h4><div class="role">Highways & bridges</div><span class="ph">+964 32 311 9300</span></div></div>
+      <div class="dept-card reveal delay-1"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="9" r="3"/><path d="M5 22c0-4 3-7 7-7s7 3 7 7"/></svg></div><div><h4>Civil Status</h4><div class="role">Civil records & passports</div><span class="ph">+964 32 311 9400</span></div></div>
+      <div class="dept-card reveal delay-2"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V8l7-5 7 5v13"/></svg></div><div><h4>Investment Authority</h4><div class="role">Opportunities & licenses</div><span class="ph">+964 32 311 9500</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== GALLERY =================== -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Gallery</span>
+      <h2 class="section-title">Karbala through <em>our lens</em></h2>
+    </div>
+    <div class="gallery">
+      <div class="tile w2 h2 reveal"><div class="img" style="background-image:url('img/shrine-sunset.webp');"></div><div class="cap">Evening at the shrines</div></div>
+      <div class="tile reveal delay-1"><div class="img" style="background-image:url('img/highway-night.webp');"></div><div class="cap">Southern road</div></div>
+      <div class="tile reveal delay-2"><div class="img" style="background-image:url('img/dome-flag.jpg');"></div><div class="cap">The Standard</div></div>
+      <div class="tile h2 reveal delay-1"><div class="img" style="background-image:url('img/shrine-night.jpg');"></div><div class="cap">City landmarks</div></div>
+      <div class="tile reveal delay-3"><div class="img" style="background-image:url('img/palm-street.jpg');"></div><div class="cap">Pilgrim's avenue</div></div>
+      <div class="tile reveal delay-2"><div class="img" style="background-image:url('img/garden.webp');"></div><div class="cap">Public gardens</div></div>
+      <div class="tile w2 reveal delay-3"><div class="img" style="background-image:url('img/city-street.jpg');"></div><div class="cap">The new boulevards</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== EVENTS =================== -->
+<section id="events" class="bg-night-2">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Calendar & Events</span>
+      <h2 class="section-title">Upcoming <em>gatherings</em></h2>
+    </div>
+    <div class="events-list">
+      <div class="event-row reveal"><div class="date"><div class="day">12</div><div class="mo">May</div></div><div class="body"><h4>2nd Karbala Investment Forum — 2026</h4><p>A forum bringing together investors and entrepreneurs to explore the governorate's flagship opportunities.</p></div><div class="meta"><div class="time">09:00 — 17:00</div><div class="place">Karbala International Hotel</div></div></div>
+      <div class="event-row reveal delay-1"><div class="date"><div class="day">25</div><div class="mo">May</div></div><div class="body"><h4>Grand Euphrates Gardens opening</h4><p>Official opening ceremony with the Governor and government officials.</p></div><div class="meta"><div class="time">18:00 — 21:00</div><div class="place">Euphrates Gardens</div></div></div>
+      <div class="event-row reveal delay-2"><div class="date"><div class="day">03</div><div class="mo">Jun</div></div><div class="body"><h4>Public municipal council session</h4><p>Open transparent session to discuss the budget and sector plans.</p></div><div class="meta"><div class="time">10:00 — 13:00</div><div class="place">Governorate Diwan</div></div></div>
+      <div class="event-row reveal delay-3"><div class="date"><div class="day">18</div><div class="mo">Jun</div></div><div class="body"><h4>Karbala traditional crafts fair</h4><p>Showcase and sale of local handicrafts and heritage products.</p></div><div class="meta"><div class="time">All day</div><div class="place">Imam Ali Square</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CONTACT =================== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact the Governor</span>
+      <h2 class="section-title">An open door to <em>every citizen</em></h2>
+      <p class="section-sub">Every message is read, every proposal considered, every complaint followed up. We commit to responding within 72 working hours.</p>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form reveal" onsubmit="event.preventDefault(); this.querySelector('button span').textContent='✓ Message Sent';">
+        <div class="field"><label>Full Name</label><input type="text" required /></div>
+        <div class="field"><label>Email</label><input type="email" required /></div>
+        <div class="field"><label>Subject</label><input type="text" /></div>
+        <div class="field"><label>Message</label><textarea required></textarea></div>
+        <button type="submit" class="btn primary" style="align-self:flex-start;">
+          <span>Send Message</span>
+          <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+
+      <aside class="contact-info reveal delay-1">
+        <h3>Contact details</h3>
+        <div class="info-row"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V10l7-5 7 5v11"/></svg></div><div><div class="lab">Address</div><div class="val">Governorate Diwan, Al-Muhafaza St., Karbala, Iraq</div></div></div>
+        <div class="info-row"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92V21a1 1 0 0 1-1.1 1A19 19 0 0 1 2 4.1 1 1 0 0 1 3 3h4.1a1 1 0 0 1 1 .75l1 4a1 1 0 0 1-.27 1L7.2 10.2a16 16 0 0 0 6.6 6.6l1.45-1.62a1 1 0 0 1 1-.27l4 1a1 1 0 0 1 .75 1z"/></svg></div><div><div class="lab">Phone</div><div class="val mono">+964 32 311 9000</div></div></div>
+        <div class="info-row"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 7 9-7"/></svg></div><div><div class="lab">Email</div><div class="val mono">info@karbala.gov.example</div></div></div>
+        <div class="info-row"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div><div class="lab">Hours</div><div class="val">Sun — Thu · 08:30 — 14:30</div></div></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:18px;">
+          <span class="kb-logo large">
+            <span class="ray"></span>
+            <span class="ring r1"></span>
+            <span class="ring r2"></span>
+            <span class="ring r3"></span>
+            <img class="logo-img" src="img/karbala-logo.webp" alt="Karbala crest" />
+          </span>
+          <div style="font-family:var(--font-display);font-size:24px;color:var(--ivory);font-style:italic;">Holy Karbala</div>
+        </div>
+        <h4>An official portal. A continuous service.</h4>
+        <p>We serve our citizens and visitors with transparency, building a tomorrow worthy of this sacred land's heritage.</p>
+      </div>
+      <div class="footer-col"><h5>Quick Links</h5><ul><li><a href="#about">About</a></li><li><a href="#news">News</a></li><li><a href="#projects">Projects</a></li><li><a href="#tourism">Pilgrimage</a></li></ul></div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="#services">Civil Status</a></li><li><a href="#services">Building Permits</a></li><li><a href="#services">Complaints</a></li><li><a href="#services">Open Data</a></li></ul></div>
+      <div class="footer-col">
+        <h5>Follow</h5>
+        <div class="socials">
+          <a href="#" aria-label="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" aria-label="facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.07C22 6.48 17.52 2 12 2S2 6.48 2 12.07C2 17.1 5.66 21.27 10.44 22v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33V22C18.34 21.27 22 17.1 22 12.07z"/></svg></a>
+          <a href="#" aria-label="youtube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg></a>
+        </div>
+        <h5 style="margin-top:32px;">Hotline</h5>
+        <p style="font-family:var(--font-mono);color:var(--gold-bright);font-size:18px;">139</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Karbala Governorate. All rights reserved.</span>
+      <span style="display:flex;gap:24px;"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Accessibility</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js?v=5"></script>
+<script src="app-v2-extra.js?v=1"></script>
+</body>
+</html>

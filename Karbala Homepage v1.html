@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>محافظة كربلاء المقدسة — البوابة الرسمية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-lang="ar">
+
+<!-- =================== TOP BAR =================== -->
+<header class="topbar" id="topbar">
+  <div class="container row">
+    <a href="#top" class="brand">
+      <span class="crest">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M12 2 L14 8 L20 8 L15 12 L17 18 L12 14 L7 18 L9 12 L4 8 L10 8 Z" fill="currentColor" fill-opacity="0.3"/>
+          <circle cx="12" cy="12" r="10"/>
+        </svg>
+      </span>
+      <span class="name">
+        <span class="ar" data-ar="محافظة كربلاء المقدسة" data-en="Karbala Governorate">محافظة كربلاء المقدسة</span>
+        <span class="sub" data-ar="البوابة الرسمية" data-en="Official Portal">البوابة الرسمية</span>
+      </span>
+    </a>
+
+    <nav class="primary">
+      <a href="#about" data-ar="نبذة" data-en="About">نبذة</a>
+      <a href="#news" data-ar="الأخبار" data-en="News">الأخبار</a>
+      <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+      <a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+      <a href="#tourism" data-ar="السياحة الدينية" data-en="Pilgrimage">السياحة الدينية</a>
+      <a href="#departments" data-ar="الدوائر" data-en="Departments">الدوائر</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+    </nav>
+
+    <div class="lang-switch" role="tablist" aria-label="Language">
+      <button class="active" data-lang-set="ar">عربي</button>
+      <button data-lang-set="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- =================== HERO =================== -->
+<section class="hero" id="top">
+  <div class="hero-layers" id="heroLayers">
+    <div class="hero-layer sky" data-depth="0"></div>
+    <div class="hero-layer stars" data-depth="0.05"></div>
+
+    <!-- Distant horizon silhouette (city + palm trees) -->
+    <div class="hero-layer" data-depth="0.15" style="display:flex;align-items:flex-end;justify-content:center;">
+      <svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" style="width:100%;height:55%;opacity:0.55;">
+        <defs>
+          <linearGradient id="hg1" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#0a2540"/>
+            <stop offset="1" stop-color="#06182d"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#hg1)" d="M0,300 L0,220 L60,220 L60,180 L120,180 L120,200 L180,200 L180,150 L220,150 L220,170 L260,170 L260,210 L320,210 L320,180 L360,180 L360,140 L400,140 L400,170 L460,170 L460,200 L520,200 L520,160 L580,160 L580,190 L640,190 L640,150 L720,150 L720,180 L780,180 L780,200 L840,200 L840,160 L900,160 L900,180 L980,180 L980,210 L1040,210 L1040,170 L1100,170 L1100,150 L1160,150 L1160,190 L1240,190 L1240,160 L1300,160 L1300,200 L1360,200 L1360,180 L1440,180 L1440,210 L1520,210 L1520,180 L1600,180 L1600,300 Z"/>
+      </svg>
+    </div>
+
+    <!-- Mid-ground: shrine silhouette (original, abstract iconographic representation — twin domes + minarets) -->
+    <div class="hero-layer dome" data-depth="0.3">
+      <svg viewBox="0 0 1400 600" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <linearGradient id="domeGrad" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="#1a3a5c"/>
+            <stop offset="50%" stop-color="#0f2a45"/>
+            <stop offset="100%" stop-color="#06182d"/>
+          </linearGradient>
+          <linearGradient id="goldEdge" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="#e8c878" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#c9a55c" stop-opacity="0"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#e8c878" stop-opacity="0.5"/>
+            <stop offset="1" stop-color="#e8c878" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+
+        <!-- Glow halos behind domes -->
+        <ellipse cx="500" cy="240" rx="180" ry="160" fill="url(#glow)"/>
+        <ellipse cx="900" cy="240" rx="180" ry="160" fill="url(#glow)"/>
+
+        <!-- Left minaret -->
+        <g fill="url(#domeGrad)" stroke="url(#goldEdge)" stroke-width="1">
+          <rect x="280" y="200" width="32" height="380"/>
+          <rect x="276" y="380" width="40" height="14"/>
+          <rect x="276" y="280" width="40" height="14"/>
+          <path d="M280,200 L296,140 L312,200 Z"/>
+          <circle cx="296" cy="135" r="6"/>
+          <line x1="296" y1="125" x2="296" y2="105" stroke="#c9a55c" stroke-width="1"/>
+          <path d="M293,108 L299,108 L296,100 Z" fill="#c9a55c"/>
+        </g>
+
+        <!-- Left dome (large) -->
+        <g>
+          <path d="M380,400 Q380,200 500,180 Q620,200 620,400 Z" fill="url(#domeGrad)" stroke="#c9a55c" stroke-width="1.5"/>
+          <!-- gold band -->
+          <path d="M380,400 L620,400" stroke="#c9a55c" stroke-width="2" fill="none"/>
+          <path d="M385,395 Q500,380 615,395" stroke="#c9a55c" stroke-width="0.8" fill="none" opacity="0.6"/>
+          <!-- finial -->
+          <line x1="500" y1="175" x2="500" y2="130" stroke="#c9a55c" stroke-width="1.5"/>
+          <circle cx="500" cy="125" r="6" fill="#c9a55c"/>
+          <circle cx="500" cy="110" r="3" fill="#c9a55c"/>
+          <!-- structure base -->
+          <rect x="370" y="400" width="260" height="180" fill="url(#domeGrad)" stroke="#c9a55c" stroke-width="0.6" stroke-opacity="0.4"/>
+          <!-- arched windows -->
+          <path d="M410,500 Q420,470 430,500 L430,540 L410,540 Z" fill="#06182d" stroke="#c9a55c" stroke-opacity="0.5" stroke-width="0.5"/>
+          <path d="M460,500 Q470,470 480,500 L480,540 L460,540 Z" fill="#06182d" stroke="#c9a55c" stroke-opacity="0.5" stroke-width="0.5"/>
+          <path d="M510,500 Q520,470 530,500 L530,540 L510,540 Z" fill="#06182d" stroke="#c9a55c" stroke-opacity="0.5" stroke-width="0.5"/>
+          <path d="M560,500 Q570,470 580,500 L580,540 L560,540 Z" fill="#06182d" stroke="#c9a55c" stroke-opacity="0.5" stroke-width="0.5"/>
+        </g>
+
+        <!-- Right dome (large) -->
+        <g>
+          <path d="M780,400 Q780,200 900,180 Q1020,200 1020,400 Z" fill="url(#domeGrad)" stroke="#c9a55c" stroke-width="1.5"/>
+          <path d="M780,400 L1020,400" stroke="#c9a55c" stroke-width="2" fill="none"/>
+          <path d="M785,395 Q900,380 1015,395" stroke="#c9a55c" stroke-width="0.8" fill="none" opacity="0.6"/>
+          <line x1="900" y1="175" x2="900" y2="130" stroke="#c9a55c" stroke-width="1.5"/>
+          <circle cx="900" cy="125" r="6" fill="#c9a55c"/>
+          <circle cx="900" cy="110" r="3" fill="#c9a55c"/>
+          <rect x="770" y="400" width="260" height="180" fill="url(#domeGrad)" stroke="#c9a55c" stroke-width="0.6" stroke-opacity="0.4"/>
+          <path d="M810,500 Q820,470 830,500 L830,540 L810,540 Z" fill="#06182d" stroke="#c9a55c" stroke-opacity="0.5" stroke-width="0.5"/>
+          <path d="M860,500 Q870,470 880,500 L880,540 L860,540 Z" fill="#06182d" stroke="#c9a55c" stroke-opacity="0.5" stroke-width="0.5"/>
+          <path d="M910,500 Q920,470 930,500 L930,540 L910,540 Z" fill="#06182d" stroke="#c9a55c" stroke-opacity="0.5" stroke-width="0.5"/>
+          <path d="M960,500 Q970,470 980,500 L980,540 L960,540 Z" fill="#06182d" stroke="#c9a55c" stroke-opacity="0.5" stroke-width="0.5"/>
+        </g>
+
+        <!-- Right minaret -->
+        <g fill="url(#domeGrad)" stroke="url(#goldEdge)" stroke-width="1">
+          <rect x="1088" y="200" width="32" height="380"/>
+          <rect x="1084" y="380" width="40" height="14"/>
+          <rect x="1084" y="280" width="40" height="14"/>
+          <path d="M1088,200 L1104,140 L1120,200 Z"/>
+          <circle cx="1104" cy="135" r="6"/>
+          <line x1="1104" y1="125" x2="1104" y2="105" stroke="#c9a55c" stroke-width="1"/>
+          <path d="M1101,108 L1107,108 L1104,100 Z" fill="#c9a55c"/>
+        </g>
+
+        <!-- Side wings -->
+        <rect x="640" y="430" width="130" height="150" fill="url(#domeGrad)" stroke="#c9a55c" stroke-opacity="0.3" stroke-width="0.5"/>
+        <rect x="200" y="450" width="170" height="130" fill="url(#domeGrad)" stroke="#c9a55c" stroke-opacity="0.3" stroke-width="0.5"/>
+        <rect x="1030" y="450" width="170" height="130" fill="url(#domeGrad)" stroke="#c9a55c" stroke-opacity="0.3" stroke-width="0.5"/>
+      </svg>
+    </div>
+
+    <div class="hero-layer glow" data-depth="0.4"></div>
+    <div class="hero-layer foreground" data-depth="0.55"></div>
+  </div>
+
+  <canvas class="particles" id="particles"></canvas>
+
+  <div class="hero-content reveal in">
+    <div class="hero-frame">
+      <div class="hero-eyebrow" data-ar="• البوابة الرسمية •" data-en="• OFFICIAL PORTAL •">• البوابة الرسمية •</div>
+      <h1 class="hero-title">
+        <span data-ar="كربلاء" data-en="KARBALA">كربلاء</span>
+        <span class="accent" data-ar="أرض الإباء و التاريخ المجيد" data-en="Land of dignity & enduring history">أرض الإباء و التاريخ المجيد</span>
+      </h1>
+      <p class="hero-quote" data-ar="مدينة الضياء — حيث تلتقي العراقة بالحاضر، و تشرق الذاكرة على ضفاف العقيدة و الإنسانية." data-en="The city of light — where heritage meets the present, and memory rises on the shores of faith and humanity.">
+        مدينة الضياء — حيث تلتقي العراقة بالحاضر، و تشرق الذاكرة على ضفاف العقيدة و الإنسانية.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#about" class="btn primary">
+          <span data-ar="تعرّف على المحافظة" data-en="Discover the Governorate">تعرّف على المحافظة</span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#services" class="btn ghost">
+          <span data-ar="الخدمات الإلكترونية" data-en="E-Services">الخدمات الإلكترونية</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span data-ar="انزل" data-en="SCROLL">انزل</span>
+    <div class="line"></div>
+  </div>
+</section>
+
+<!-- =================== TICKER =================== -->
+<div class="ticker">
+  <div class="container" style="position:relative;">
+    <span class="label"><span class="pulse"></span><span data-ar="عاجل" data-en="LIVE">عاجل</span></span>
+    <div class="ticker-track">
+      <span data-ar="انطلاق المرحلة الثانية من مشروع تطوير البنية التحتية في قضاء الحسينية" data-en="Phase II of Husayniyah infrastructure development launched">انطلاق المرحلة الثانية من مشروع تطوير البنية التحتية في قضاء الحسينية</span>
+      <span data-ar="افتتاح مستشفى تخصصي بسعة 200 سرير في مركز المحافظة" data-en="200-bed specialty hospital opens in the city center">افتتاح مستشفى تخصصي بسعة 200 سرير في مركز المحافظة</span>
+      <span data-ar="استكمال إنشاء 12 مدرسة جديدة ضمن خطة عام 2026" data-en="12 new schools completed under 2026 plan">استكمال إنشاء 12 مدرسة جديدة ضمن خطة عام 2026</span>
+      <span data-ar="توقيع اتفاقية تعاون اقتصادي مع شركاء دوليين" data-en="International economic partnership signed">توقيع اتفاقية تعاون اقتصادي مع شركاء دوليين</span>
+      <!-- duplicate for seamless loop -->
+      <span data-ar="انطلاق المرحلة الثانية من مشروع تطوير البنية التحتية في قضاء الحسينية" data-en="Phase II of Husayniyah infrastructure development launched">انطلاق المرحلة الثانية من مشروع تطوير البنية التحتية في قضاء الحسينية</span>
+      <span data-ar="افتتاح مستشفى تخصصي بسعة 200 سرير في مركز المحافظة" data-en="200-bed specialty hospital opens in the city center">افتتاح مستشفى تخصصي بسعة 200 سرير في مركز المحافظة</span>
+      <span data-ar="استكمال إنشاء 12 مدرسة جديدة ضمن خطة عام 2026" data-en="12 new schools completed under 2026 plan">استكمال إنشاء 12 مدرسة جديدة ضمن خطة عام 2026</span>
+      <span data-ar="توقيع اتفاقية تعاون اقتصادي مع شركاء دوليين" data-en="International economic partnership signed">توقيع اتفاقية تعاون اقتصادي مع شركاء دوليين</span>
+    </div>
+  </div>
+</div>
+
+<!-- =================== STATS =================== -->
+<section class="stats" id="stats">
+  <div class="bg-pattern"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="المحافظة بالأرقام" data-en="By the Numbers">المحافظة بالأرقام</span>
+      <h2 class="section-title" data-ar="إنجاز يُقاس و خدمة تُلمَس" data-en="Measured progress, tangible service">إنجاز يُقاس و خدمة تُلمَس</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat reveal delay-1">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 L4 7 v10 L12 22 L20 17 V7 Z"/><path d="M12 2 v20 M4 7 l8 5 8-5"/></svg></div>
+        <div class="num"><span data-count="5034">0</span><span class="suffix">كم²</span></div>
+        <div class="label" data-ar="مساحة المحافظة" data-en="Total area">مساحة المحافظة</div>
+      </div>
+      <div class="stat reveal delay-2">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5M14 19c0-2 2-4 5-4"/></svg></div>
+        <div class="num"><span data-count="1490">0</span><span class="suffix">ألف</span></div>
+        <div class="label" data-ar="عدد السكان" data-en="Population">عدد السكان</div>
+      </div>
+      <div class="stat reveal delay-3">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-7h6v7"/></svg></div>
+        <div class="num"><span data-count="247">0</span><span class="suffix">+</span></div>
+        <div class="label" data-ar="مشروع قيد التنفيذ" data-en="Active projects">مشروع قيد التنفيذ</div>
+      </div>
+      <div class="stat reveal delay-4">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 4 3 16 0 20M12 2c-3 4-3 16 0 20"/></svg></div>
+        <div class="num"><span data-count="20">0</span><span class="suffix">مليون</span></div>
+        <div class="label" data-ar="زائر سنوياً" data-en="Annual pilgrims">زائر سنوياً</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== NEWS =================== -->
+<section id="news" class="bg-night-2">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="آخر المستجدات" data-en="Latest Updates">آخر المستجدات</span>
+      <h2 class="section-title" data-ar="أخبار و فعاليات المحافظة" data-en="News & events">أخبار و فعاليات المحافظة</h2>
+      <div class="divider-ornament"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 L14 10 L22 12 L14 14 L12 22 L10 14 L2 12 L10 10 Z"/></svg></div>
+    </div>
+
+    <div class="news-grid">
+      <article class="news-card feature reveal">
+        <div class="img">
+          <div style="background-image:linear-gradient(135deg,#1a3a5c,#0a2540),repeating-linear-gradient(45deg,#c9a55c 0 1px,transparent 1px 14px);"></div>
+        </div>
+        <div class="meta"><span class="tag" data-ar="رئيسي" data-en="FEATURED">رئيسي</span></div>
+        <div class="body">
+          <div class="date" data-ar="٢٢ نيسان ٢٠٢٦" data-en="22 APR 2026">٢٢ نيسان ٢٠٢٦</div>
+          <h3 data-ar="المحافظ يفتتح المرحلة الذهبية لتطوير الواجهة النهرية و حدائق الحسين" data-en="Governor opens the golden phase of waterfront and Husayn Gardens redevelopment">المحافظ يفتتح المرحلة الذهبية لتطوير الواجهة النهرية و حدائق الحسين</h3>
+          <p data-ar="مشروع متكامل بمساحة ٤٢ هكتاراً يعيد رسم ملامح المدينة و يربط الحرمين الشريفين بشبكة مشاة و حدائق و معالم ضوئية." data-en="A 42-hectare master project reshapes the city, linking the two sacred shrines through pedestrian routes, gardens and lighting features.">مشروع متكامل بمساحة ٤٢ هكتاراً يعيد رسم ملامح المدينة و يربط الحرمين الشريفين بشبكة مشاة و حدائق و معالم ضوئية.</p>
+          <span class="read"><span data-ar="اقرأ المزيد" data-en="Read more">اقرأ المزيد</span><span class="line"></span></span>
+        </div>
+      </article>
+
+      <article class="news-card reveal delay-1">
+        <div class="img">
+          <div style="background-image:linear-gradient(135deg,#1a4d5c,#06182d),repeating-linear-gradient(-45deg,#c9a55c 0 1px,transparent 1px 18px);"></div>
+        </div>
+        <div class="meta"><span class="tag" data-ar="بنية تحتية" data-en="INFRASTRUCTURE">بنية تحتية</span></div>
+        <div class="body">
+          <div class="date" data-ar="١٨ نيسان ٢٠٢٦" data-en="18 APR 2026">١٨ نيسان ٢٠٢٦</div>
+          <h3 data-ar="استكمال طريق الزائرين الجنوبي بطول ٣٢ كم" data-en="Southern pilgrims' road completed — 32 km">استكمال طريق الزائرين الجنوبي بطول ٣٢ كم</h3>
+          <p data-ar="مسار حضاري متكامل يخدم ملايين الزائرين خلال المواسم الكبرى." data-en="A landmark route serving millions of pilgrims during major seasons.">مسار حضاري متكامل يخدم ملايين الزائرين خلال المواسم الكبرى.</p>
+          <span class="read"><span data-ar="اقرأ المزيد" data-en="Read more">اقرأ المزيد</span><span class="line"></span></span>
+        </div>
+      </article>
+
+      <article class="news-card reveal delay-2">
+        <div class="img">
+          <div style="background-image:linear-gradient(135deg,#102d4f,#0a2540),repeating-linear-gradient(0deg,#c9a55c 0 1px,transparent 1px 22px);"></div>
+        </div>
+        <div class="meta"><span class="tag" data-ar="صحة" data-en="HEALTH">صحة</span></div>
+        <div class="body">
+          <div class="date" data-ar="١٤ نيسان ٢٠٢٦" data-en="14 APR 2026">١٤ نيسان ٢٠٢٦</div>
+          <h3 data-ar="افتتاح مركز للقلب و الأوعية الدموية" data-en="Cardiovascular center inaugurated">افتتاح مركز للقلب و الأوعية الدموية</h3>
+          <p data-ar="ضمن خطة المحافظة لتعزيز الخدمات الصحية و تخصصاتها الدقيقة." data-en="Part of a wider plan to expand specialist healthcare in the governorate.">ضمن خطة المحافظة لتعزيز الخدمات الصحية و تخصصاتها الدقيقة.</p>
+          <span class="read"><span data-ar="اقرأ المزيد" data-en="Read more">اقرأ المزيد</span><span class="line"></span></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =================== GOVERNOR =================== -->
+<section id="about" class="bg-night">
+  <div class="container">
+    <div class="governor">
+      <div class="gov-portrait reveal">
+        <div class="frame"></div>
+        <div class="img" style="background:
+            linear-gradient(180deg, rgba(6,24,45,0.05), rgba(6,24,45,0.5)),
+            radial-gradient(circle at 50% 35%, #2a4a6a 0%, #0a2540 60%),
+            repeating-linear-gradient(45deg, rgba(201,165,92,0.05) 0 2px, transparent 2px 20px);
+            display:grid;place-items:center;color:#c9a55c;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;">
+          <span style="text-align:center;line-height:1.8;">[ صورة المحافظ ]<br/>PORTRAIT.JPG<br/>4:5 — official</span>
+        </div>
+        <div class="stamp">
+          <div>
+            <span style="font-size:10px;letter-spacing:0.3em;display:block;margin-bottom:4px;">EST.</span>
+            <span class="num">١٩٧٦</span>
+            <span style="font-size:10px;display:block;margin-top:2px;">المحافظة</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gov-content reveal delay-1">
+        <span class="eyebrow" data-ar="كلمة المحافظ" data-en="Governor's Address">كلمة المحافظ</span>
+        <h2 class="section-title" data-ar="رؤية تليق بقدسية المكان" data-en="A vision worthy of this sacred land">رؤية تليق بقدسية المكان</h2>
+
+        <blockquote data-ar="«إنّ كربلاء أمانة في أعناقنا، فمن واجبنا أن نقدّم لها ما يليق بتاريخها العريق و مكانتها في وجدان العالم. نعمل بكل جدّ لبناء مستقبل يجمع بين أصالة الماضي و عمران الحاضر.»" data-en="“Karbala is a trust upon our shoulders. We labor to give her what befits her noble history and her place in the world's conscience — a future that joins the authenticity of the past with the architecture of tomorrow.”">
+          «إنّ كربلاء أمانة في أعناقنا، فمن واجبنا أن نقدّم لها ما يليق بتاريخها العريق و مكانتها في وجدان العالم. نعمل بكل جدّ لبناء مستقبل يجمع بين أصالة الماضي و عمران الحاضر.»
+        </blockquote>
+
+        <div class="signature">
+          <div>
+            <div class="name" data-ar="نصيف جاسم الخطّابي" data-en="Naseef J. Al-Khattabi">نصيف جاسم الخطّابي</div>
+            <div class="title" data-ar="محافظ كربلاء المقدسة" data-en="Governor of the Holy Karbala">محافظ كربلاء المقدسة</div>
+          </div>
+          <div class="signature-line"></div>
+          <a href="#contact" class="btn ghost" style="padding:12px 20px;font-size:13px;">
+            <span data-ar="راسل المحافظ" data-en="Write to the Governor">راسل المحافظ</span>
+            <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== SERVICES =================== -->
+<section id="services" class="bg-ivory">
+  <div class="pattern-overlay"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="الخدمات الإلكترونية" data-en="E-Services">الخدمات الإلكترونية</span>
+      <h2 class="section-title" data-ar="حكومة قريبة من المواطن" data-en="Government, closer to the citizen">حكومة قريبة من المواطن</h2>
+      <p class="section-sub" data-ar="بوابة موحّدة لإنجاز معاملاتك دون الحاجة لمراجعة الدوائر، بكل أمان و خصوصية." data-en="One unified portal to complete your transactions, securely and without queues.">بوابة موحّدة لإنجاز معاملاتك دون الحاجة لمراجعة الدوائر، بكل أمان و خصوصية.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="num">٠١ / SERVICE</div>
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 9h18M7 14h4"/></svg></div>
+        <h3 data-ar="معاملات الأحوال المدنية" data-en="Civil Status Services">معاملات الأحوال المدنية</h3>
+        <p data-ar="استخراج هويات و شهادات و معاملات النفوس بشكل إلكتروني كامل." data-en="Issue IDs, certificates and civil records, fully online.">استخراج هويات و شهادات و معاملات النفوس بشكل إلكتروني كامل.</p>
+        <span class="go" data-ar="ابدأ الآن →" data-en="START →">ابدأ الآن →</span>
+      </div>
+
+      <div class="service-card reveal delay-1">
+        <div class="num">٠٢ / SERVICE</div>
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 21V11l9-7 9 7v10"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3 data-ar="تراخيص البناء" data-en="Building Permits">تراخيص البناء</h3>
+        <p data-ar="تقديم طلبات الترخيص و متابعتها مع الجهات المختصة عبر منصة موحدة." data-en="Apply for and track building permits via a single integrated platform.">تقديم طلبات الترخيص و متابعتها مع الجهات المختصة عبر منصة موحدة.</p>
+        <span class="go" data-ar="ابدأ الآن →" data-en="START →">ابدأ الآن →</span>
+      </div>
+
+      <div class="service-card reveal delay-2">
+        <div class="num">٠٣ / SERVICE</div>
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3 data-ar="حجز المواعيد" data-en="Appointments">حجز المواعيد</h3>
+        <p data-ar="حدد موعدك في أي دائرة حكومية و وفّر وقتك دون الانتظار." data-en="Reserve your slot at any department, no queues required.">حدد موعدك في أي دائرة حكومية و وفّر وقتك دون الانتظار.</p>
+        <span class="go" data-ar="ابدأ الآن →" data-en="START →">ابدأ الآن →</span>
+      </div>
+
+      <div class="service-card reveal delay-3">
+        <div class="num">٠٤ / SERVICE</div>
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 11V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h7"/><path d="M16 21l2 2 4-4"/></svg></div>
+        <h3 data-ar="الشكاوى و المقترحات" data-en="Complaints & Suggestions">الشكاوى و المقترحات</h3>
+        <p data-ar="قدّم شكواك أو مقترحك و تابعه حتى الإغلاق بشفافية كاملة." data-en="File or follow up your complaint with full transparency.">قدّم شكواك أو مقترحك و تابعه حتى الإغلاق بشفافية كاملة.</p>
+        <span class="go" data-ar="ابدأ الآن →" data-en="START →">ابدأ الآن →</span>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="num">٠٥ / SERVICE</div>
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 3v18"/></svg></div>
+        <h3 data-ar="الخدمات البلدية" data-en="Municipal Services">الخدمات البلدية</h3>
+        <p data-ar="تقديم طلبات الصيانة و النظافة و الإنارة لشوارع و أحياء المحافظة." data-en="Request maintenance, cleaning and lighting for streets and neighborhoods.">تقديم طلبات الصيانة و النظافة و الإنارة لشوارع و أحياء المحافظة.</p>
+        <span class="go" data-ar="ابدأ الآن →" data-en="START →">ابدأ الآن →</span>
+      </div>
+
+      <div class="service-card reveal delay-1">
+        <div class="num">٠٦ / SERVICE</div>
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3 data-ar="التسجيل و الإستحقاقات" data-en="Registration & Benefits">التسجيل و الإستحقاقات</h3>
+        <p data-ar="منصة التسجيل في برامج الدعم و الرعاية الاجتماعية و الإسكان." data-en="Apply for housing, welfare and social benefits programmes.">منصة التسجيل في برامج الدعم و الرعاية الاجتماعية و الإسكان.</p>
+        <span class="go" data-ar="ابدأ الآن →" data-en="START →">ابدأ الآن →</span>
+      </div>
+
+      <div class="service-card reveal delay-2">
+        <div class="num">٠٧ / SERVICE</div>
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3 data-ar="الاستثمار و الأعمال" data-en="Investment & Business">الاستثمار و الأعمال</h3>
+        <p data-ar="فرص استثمارية مفتوحة و تسهيلات لرواد الأعمال و الشركات." data-en="Open investment opportunities and incentives for entrepreneurs.">فرص استثمارية مفتوحة و تسهيلات لرواد الأعمال و الشركات.</p>
+        <span class="go" data-ar="ابدأ الآن →" data-en="START →">ابدأ الآن →</span>
+      </div>
+
+      <div class="service-card reveal delay-3">
+        <div class="num">٠٨ / SERVICE</div>
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12h7m4 0h7"/><circle cx="12" cy="12" r="2"/><path d="M5 6h14M5 18h14"/></svg></div>
+        <h3 data-ar="البيانات المفتوحة" data-en="Open Data">البيانات المفتوحة</h3>
+        <p data-ar="مكتبة بيانات و إحصاءات يومية متاحة للباحثين و الصحفيين و العموم." data-en="Open datasets and daily statistics for researchers, journalists and the public.">مكتبة بيانات و إحصاءات يومية متاحة للباحثين و الصحفيين و العموم.</p>
+        <span class="go" data-ar="ابدأ الآن →" data-en="START →">ابدأ الآن →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== PROJECTS =================== -->
+<section id="projects" class="bg-night-2">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="المشاريع و الإنجازات" data-en="Projects & Milestones">المشاريع و الإنجازات</span>
+      <h2 class="section-title" data-ar="ورشٌ مفتوحة على المستقبل" data-en="Building tomorrow, today">ورشٌ مفتوحة على المستقبل</h2>
+    </div>
+
+    <div class="projects-list">
+      <div class="project-row reveal">
+        <div class="idx">٠١</div>
+        <div class="info">
+          <h4 data-ar="تطوير الواجهة بين الحرمين الشريفين" data-en="Sacred shrines waterfront masterplan">تطوير الواجهة بين الحرمين الشريفين</h4>
+          <div class="loc" data-ar="مركز كربلاء — ٤٢ هكتار" data-en="Karbala center · 42 ha">مركز كربلاء — ٤٢ هكتار</div>
+        </div>
+        <div class="progress">
+          <div class="bar"><span style="--p:78%"></span></div>
+          <div class="pct">78% — INFRA / URBAN</div>
+        </div>
+        <div class="budget" data-ar="١٤٠ مليار د.ع" data-en="IQD 140 B">١٤٠ مليار د.ع<small data-ar="الميزانية" data-en="BUDGET">الميزانية</small></div>
+        <div><span class="status exec" data-ar="قيد التنفيذ" data-en="EXECUTING">قيد التنفيذ</span></div>
+        <div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="project-row reveal">
+        <div class="idx">٠٢</div>
+        <div class="info">
+          <h4 data-ar="مستشفى كربلاء التخصصي" data-en="Karbala Specialty Hospital">مستشفى كربلاء التخصصي</h4>
+          <div class="loc" data-ar="حي الإسكان — ٢٠٠ سرير" data-en="Iskan district · 200 beds">حي الإسكان — ٢٠٠ سرير</div>
+        </div>
+        <div class="progress">
+          <div class="bar"><span style="--p:100%"></span></div>
+          <div class="pct">100% — HEALTH</div>
+        </div>
+        <div class="budget" data-ar="٨٢ مليار د.ع" data-en="IQD 82 B">٨٢ مليار د.ع<small data-ar="الميزانية" data-en="BUDGET">الميزانية</small></div>
+        <div><span class="status done" data-ar="مكتمل" data-en="COMPLETE">مكتمل</span></div>
+        <div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="project-row reveal">
+        <div class="idx">٠٣</div>
+        <div class="info">
+          <h4 data-ar="طريق الزائرين الجنوبي" data-en="Southern pilgrims' road">طريق الزائرين الجنوبي</h4>
+          <div class="loc" data-ar="جنوب المحافظة — ٣٢ كم" data-en="South — 32 km">جنوب المحافظة — ٣٢ كم</div>
+        </div>
+        <div class="progress">
+          <div class="bar"><span style="--p:92%"></span></div>
+          <div class="pct">92% — TRANSPORT</div>
+        </div>
+        <div class="budget" data-ar="٦٤ مليار د.ع" data-en="IQD 64 B">٦٤ مليار د.ع<small data-ar="الميزانية" data-en="BUDGET">الميزانية</small></div>
+        <div><span class="status exec" data-ar="قيد التنفيذ" data-en="EXECUTING">قيد التنفيذ</span></div>
+        <div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="project-row reveal">
+        <div class="idx">٠٤</div>
+        <div class="info">
+          <h4 data-ar="مدينة الإسكان النموذجية" data-en="Model housing city">مدينة الإسكان النموذجية</h4>
+          <div class="loc" data-ar="قضاء الحر — ٧,٢٠٠ وحدة" data-en="Al-Hurr district · 7,200 units">قضاء الحر — ٧,٢٠٠ وحدة</div>
+        </div>
+        <div class="progress">
+          <div class="bar"><span style="--p:45%"></span></div>
+          <div class="pct">45% — HOUSING</div>
+        </div>
+        <div class="budget" data-ar="٢٠٥ مليار د.ع" data-en="IQD 205 B">٢٠٥ مليار د.ع<small data-ar="الميزانية" data-en="BUDGET">الميزانية</small></div>
+        <div><span class="status exec" data-ar="قيد التنفيذ" data-en="EXECUTING">قيد التنفيذ</span></div>
+        <div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="project-row reveal">
+        <div class="idx">٠٥</div>
+        <div class="info">
+          <h4 data-ar="منظومة معالجة المياه" data-en="Water treatment network">منظومة معالجة المياه</h4>
+          <div class="loc" data-ar="٤ محطات — مغذيات الفرات" data-en="4 stations · Euphrates feeders">٤ محطات — مغذيات الفرات</div>
+        </div>
+        <div class="progress">
+          <div class="bar"><span style="--p:18%"></span></div>
+          <div class="pct">18% — UTILITIES</div>
+        </div>
+        <div class="budget" data-ar="٩٠ مليار د.ع" data-en="IQD 90 B">٩٠ مليار د.ع<small data-ar="الميزانية" data-en="BUDGET">الميزانية</small></div>
+        <div><span class="status plan" data-ar="مرحلة التخطيط" data-en="PLANNING">مرحلة التخطيط</span></div>
+        <div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TOURISM =================== -->
+<section id="tourism" class="bg-night">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="السياحة الدينية و الثقافية" data-en="Pilgrimage & Heritage">السياحة الدينية و الثقافية</span>
+      <h2 class="section-title" data-ar="معالم تنبض بالذاكرة" data-en="Landmarks that breathe memory">معالم تنبض بالذاكرة</h2>
+      <p class="section-sub" data-ar="من الحرمين الشريفين إلى مخيم العلقمي و الأنهر العتيقة، تروي كربلاء قصة العقيدة و الإنسانية." data-en="From the two sacred shrines to the camp of Al-Alqami and the ancient rivers, Karbala tells a story of faith and humanity.">من الحرمين الشريفين إلى مخيم العلقمي و الأنهر العتيقة، تروي كربلاء قصة العقيدة و الإنسانية.</p>
+    </div>
+
+    <div class="tourism-grid">
+      <div class="tour-tile large reveal">
+        <div class="img" style="background-image:linear-gradient(135deg,#1a3a5c,#06182d),repeating-linear-gradient(60deg,rgba(201,165,92,0.15) 0 1px,transparent 1px 32px);"></div>
+        <div class="body">
+          <div class="kind" data-ar="الموقع الأبرز" data-en="HERITAGE • PRIMARY">الموقع الأبرز</div>
+          <h4 data-ar="الحرمان الشريفان" data-en="The Two Sacred Shrines">الحرمان الشريفان</h4>
+          <p data-ar="قلب المدينة الروحي و وجهة الزائرين من شتى أنحاء العالم." data-en="The spiritual heart of the city and a destination for pilgrims worldwide.">قلب المدينة الروحي و وجهة الزائرين من شتى أنحاء العالم.</p>
+        </div>
+      </div>
+
+      <div class="tour-tile reveal delay-1">
+        <div class="img" style="background-image:linear-gradient(135deg,#1a4d5c,#0a2540),repeating-linear-gradient(0deg,rgba(201,165,92,0.12) 0 1px,transparent 1px 24px);"></div>
+        <div class="body">
+          <div class="kind" data-ar="معلم تاريخي" data-en="HISTORICAL">معلم تاريخي</div>
+          <h4 data-ar="مخيم العلقمي" data-en="Al-Alqami Camp">مخيم العلقمي</h4>
+          <p data-ar="موقع روحي خالد." data-en="An eternal spiritual site.">موقع روحي خالد.</p>
+        </div>
+      </div>
+
+      <div class="tour-tile reveal delay-2">
+        <div class="img" style="background-image:linear-gradient(135deg,#102d4f,#06182d),repeating-linear-gradient(45deg,rgba(201,165,92,0.12) 0 1px,transparent 1px 28px);"></div>
+        <div class="body">
+          <div class="kind" data-ar="طبيعة" data-en="NATURE">طبيعة</div>
+          <h4 data-ar="بحيرة الرزّازة" data-en="Razzaza Lake">بحيرة الرزّازة</h4>
+          <p data-ar="من أكبر بحيرات العراق." data-en="One of Iraq's largest lakes.">من أكبر بحيرات العراق.</p>
+        </div>
+      </div>
+
+      <div class="tour-tile large reveal delay-3">
+        <div class="img" style="background-image:linear-gradient(135deg,#0f3540,#0a2540),repeating-linear-gradient(-30deg,rgba(201,165,92,0.18) 0 1px,transparent 1px 36px);"></div>
+        <div class="body">
+          <div class="kind" data-ar="مزارات" data-en="HOLY SITES">مزارات</div>
+          <h4 data-ar="ضريح الحر الرياحي" data-en="Shrine of Al-Hurr">ضريح الحر الرياحي</h4>
+          <p data-ar="مَعلم تاريخي شامخ شمال شرق المدينة، يحكي صفحة من الإباء و الكرامة." data-en="A noble historical landmark northeast of the city — a page of dignity and honor.">مَعلم تاريخي شامخ شمال شرق المدينة، يحكي صفحة من الإباء و الكرامة.</p>
+        </div>
+      </div>
+
+      <div class="tour-tile reveal delay-2">
+        <div class="img" style="background-image:linear-gradient(135deg,#1a4d5c,#102d4f),repeating-linear-gradient(90deg,rgba(201,165,92,0.12) 0 1px,transparent 1px 20px);"></div>
+        <div class="body">
+          <div class="kind" data-ar="ثقافي" data-en="CULTURE">ثقافي</div>
+          <h4 data-ar="مكتبة الروضة" data-en="The Rawda Library">مكتبة الروضة</h4>
+          <p data-ar="مخطوطات نادرة." data-en="Rare manuscripts.">مخطوطات نادرة.</p>
+        </div>
+      </div>
+
+      <div class="tour-tile reveal delay-3">
+        <div class="img" style="background-image:linear-gradient(135deg,#0f2a45,#06182d),repeating-linear-gradient(120deg,rgba(201,165,92,0.12) 0 1px,transparent 1px 26px);"></div>
+        <div class="body">
+          <div class="kind" data-ar="تراث" data-en="HERITAGE">تراث</div>
+          <h4 data-ar="خان النخيلة" data-en="Khan Al-Nukhayla">خان النخيلة</h4>
+          <p data-ar="مَعلم تجاري عثماني." data-en="An Ottoman-era trading inn.">مَعلم تجاري عثماني.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== DEPARTMENTS =================== -->
+<section id="departments" class="bg-night-2">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="الدوائر التابعة" data-en="Affiliated Departments">الدوائر التابعة</span>
+      <h2 class="section-title" data-ar="الجهاز الإداري للمحافظة" data-en="The administrative network">الجهاز الإداري للمحافظة</h2>
+    </div>
+
+    <div class="departments-grid">
+      <div class="dept-card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-7h6v7"/></svg></div>
+        <div class="info">
+          <h4 data-ar="مديرية بلديات كربلاء" data-en="Karbala Municipalities">مديرية بلديات كربلاء</h4>
+          <div class="role" data-ar="الخدمات البلدية و التخطيط" data-en="Municipal services & planning">الخدمات البلدية و التخطيط</div>
+          <span class="ph">+964 32 311 9000</span>
+        </div>
+        <span class="arrow-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="dept-card reveal delay-1">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 12c0 6-4 10-10 10S2 18 2 12 6 2 12 2"/><path d="M22 4l-9 9-3-3"/></svg></div>
+        <div class="info">
+          <h4 data-ar="دائرة صحة كربلاء" data-en="Karbala Health">دائرة صحة كربلاء</h4>
+          <div class="role" data-ar="المستشفيات و المراكز الصحية" data-en="Hospitals & clinics">المستشفيات و المراكز الصحية</div>
+          <span class="ph">+964 32 311 9100</span>
+        </div>
+        <span class="arrow-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="dept-card reveal delay-2">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12l10-7 10 7"/><path d="M6 10v8h12v-8"/><path d="M12 22V14"/></svg></div>
+        <div class="info">
+          <h4 data-ar="مديرية تربية كربلاء" data-en="Karbala Education">مديرية تربية كربلاء</h4>
+          <div class="role" data-ar="المدارس الحكومية و الأهلية" data-en="Public & private schools">المدارس الحكومية و الأهلية</div>
+          <span class="ph">+964 32 311 9200</span>
+        </div>
+        <span class="arrow-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="dept-card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div>
+        <div class="info">
+          <h4 data-ar="دائرة طرق و جسور كربلاء" data-en="Roads & Bridges">دائرة طرق و جسور كربلاء</h4>
+          <div class="role" data-ar="الطرق الخارجية و الجسور" data-en="Highways & bridges">الطرق الخارجية و الجسور</div>
+          <span class="ph">+964 32 311 9300</span>
+        </div>
+        <span class="arrow-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="dept-card reveal delay-1">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="9" r="3"/><path d="M5 22c0-4 3-7 7-7s7 3 7 7"/></svg></div>
+        <div class="info">
+          <h4 data-ar="دائرة الأحوال المدنية" data-en="Civil Status">دائرة الأحوال المدنية</h4>
+          <div class="role" data-ar="السجل المدني و الجوازات" data-en="Civil records & passports">السجل المدني و الجوازات</div>
+          <span class="ph">+964 32 311 9400</span>
+        </div>
+        <span class="arrow-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+
+      <div class="dept-card reveal delay-2">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M10 21v-7h4v7"/></svg></div>
+        <div class="info">
+          <h4 data-ar="هيئة الاستثمار" data-en="Investment Authority">هيئة الاستثمار</h4>
+          <div class="role" data-ar="الفرص و التراخيص الاستثمارية" data-en="Opportunities & licenses">الفرص و التراخيص الاستثمارية</div>
+          <span class="ph">+964 32 311 9500</span>
+        </div>
+        <span class="arrow-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== GALLERY =================== -->
+<section id="gallery" class="bg-night">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="معرض الصور" data-en="Gallery">معرض الصور</span>
+      <h2 class="section-title" data-ar="كربلاء بعدسة المحافظة" data-en="Karbala through our lens">كربلاء بعدسة المحافظة</h2>
+    </div>
+
+    <div class="gallery">
+      <div class="tile w2 h2 reveal">
+        <div class="img" style="background-image:linear-gradient(135deg,#1a3a5c,#06182d),repeating-linear-gradient(45deg,rgba(201,165,92,0.18) 0 1px,transparent 1px 30px);"></div>
+        <div class="cap" data-ar="مساء الحرمين الشريفين" data-en="Evening at the shrines">مساء الحرمين الشريفين</div>
+      </div>
+      <div class="tile reveal delay-1">
+        <div class="img" style="background-image:linear-gradient(135deg,#1a4d5c,#0a2540),repeating-linear-gradient(0deg,rgba(201,165,92,0.18) 0 1px,transparent 1px 18px);"></div>
+        <div class="cap" data-ar="افتتاح الجسر" data-en="Bridge opening">افتتاح الجسر</div>
+      </div>
+      <div class="tile reveal delay-2">
+        <div class="img" style="background-image:linear-gradient(135deg,#102d4f,#06182d),repeating-linear-gradient(90deg,rgba(201,165,92,0.18) 0 1px,transparent 1px 22px);"></div>
+        <div class="cap" data-ar="حفل الزائرين" data-en="Pilgrim gathering">حفل الزائرين</div>
+      </div>
+      <div class="tile h2 reveal delay-1">
+        <div class="img" style="background-image:linear-gradient(135deg,#0f2a45,#0a2540),repeating-linear-gradient(60deg,rgba(201,165,92,0.18) 0 1px,transparent 1px 26px);"></div>
+        <div class="cap" data-ar="معالم المدينة" data-en="City landmarks">معالم المدينة</div>
+      </div>
+      <div class="tile reveal delay-3">
+        <div class="img" style="background-image:linear-gradient(135deg,#1a4d5c,#102d4f),repeating-linear-gradient(-45deg,rgba(201,165,92,0.18) 0 1px,transparent 1px 24px);"></div>
+        <div class="cap" data-ar="أسواق المدينة" data-en="Markets">أسواق المدينة</div>
+      </div>
+      <div class="tile reveal delay-2">
+        <div class="img" style="background-image:linear-gradient(135deg,#0f3540,#06182d),repeating-linear-gradient(15deg,rgba(201,165,92,0.18) 0 1px,transparent 1px 32px);"></div>
+        <div class="cap" data-ar="ورشة العمل" data-en="Workshop">ورشة العمل</div>
+      </div>
+      <div class="tile w2 reveal delay-3">
+        <div class="img" style="background-image:linear-gradient(135deg,#1a3a5c,#0f3540),repeating-linear-gradient(75deg,rgba(201,165,92,0.18) 0 1px,transparent 1px 28px);"></div>
+        <div class="cap" data-ar="الواجهة الجديدة" data-en="New waterfront">الواجهة الجديدة</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== EVENTS =================== -->
+<section id="events" class="bg-night-2">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="التقويم و الفعاليات" data-en="Calendar & Events">التقويم و الفعاليات</span>
+      <h2 class="section-title" data-ar="مواعيد قادمة لا تفوّتها" data-en="Upcoming gatherings">مواعيد قادمة لا تفوّتها</h2>
+    </div>
+
+    <div class="events-list">
+      <div class="event-row reveal">
+        <div class="date">
+          <div class="day">١٢</div>
+          <div class="mo" data-ar="أيار" data-en="MAY">أيار</div>
+        </div>
+        <div class="body">
+          <h4 data-ar="مؤتمر الاستثمار الثاني — كربلاء ٢٠٢٦" data-en="2nd Karbala Investment Forum — 2026">مؤتمر الاستثمار الثاني — كربلاء ٢٠٢٦</h4>
+          <p data-ar="ملتقى يجمع المستثمرين و رواد الأعمال لاستعراض الفرص في القطاعات الكبرى للمحافظة." data-en="A forum bringing together investors and entrepreneurs to explore the governorate's flagship opportunities.">ملتقى يجمع المستثمرين و رواد الأعمال لاستعراض الفرص في القطاعات الكبرى للمحافظة.</p>
+        </div>
+        <div class="meta">
+          <div class="time" data-ar="٠٩:٠٠ — ١٧:٠٠" data-en="09:00 — 17:00">٠٩:٠٠ — ١٧:٠٠</div>
+          <div class="place" data-ar="فندق كربلاء الدولي" data-en="Karbala International Hotel">فندق كربلاء الدولي</div>
+        </div>
+      </div>
+
+      <div class="event-row reveal delay-1">
+        <div class="date">
+          <div class="day">٢٥</div>
+          <div class="mo" data-ar="أيار" data-en="MAY">أيار</div>
+        </div>
+        <div class="body">
+          <h4 data-ar="افتتاح حدائق الفرات الكبرى" data-en="Grand Euphrates Gardens opening">افتتاح حدائق الفرات الكبرى</h4>
+          <p data-ar="حفل افتتاح رسمي بحضور المحافظ و ممثلي المؤسسات الحكومية و الأهلية." data-en="Official opening ceremony with the Governor and government officials.">حفل افتتاح رسمي بحضور المحافظ و ممثلي المؤسسات الحكومية و الأهلية.</p>
+        </div>
+        <div class="meta">
+          <div class="time" data-ar="١٨:٠٠ — ٢١:٠٠" data-en="18:00 — 21:00">١٨:٠٠ — ٢١:٠٠</div>
+          <div class="place" data-ar="حدائق الفرات" data-en="Euphrates Gardens">حدائق الفرات</div>
+        </div>
+      </div>
+
+      <div class="event-row reveal delay-2">
+        <div class="date">
+          <div class="day">٠٣</div>
+          <div class="mo" data-ar="حزيران" data-en="JUN">حزيران</div>
+        </div>
+        <div class="body">
+          <h4 data-ar="جلسة المجلس البلدي العامة" data-en="Public municipal council session">جلسة المجلس البلدي العامة</h4>
+          <p data-ar="جلسة شفافة مفتوحة للمواطنين لمناقشة الميزانية و الخطط القطاعية." data-en="Open transparent session to discuss the budget and sector plans.">جلسة شفافة مفتوحة للمواطنين لمناقشة الميزانية و الخطط القطاعية.</p>
+        </div>
+        <div class="meta">
+          <div class="time" data-ar="١٠:٠٠ — ١٣:٠٠" data-en="10:00 — 13:00">١٠:٠٠ — ١٣:٠٠</div>
+          <div class="place" data-ar="ديوان المحافظة" data-en="Governorate Diwan">ديوان المحافظة</div>
+        </div>
+      </div>
+
+      <div class="event-row reveal delay-3">
+        <div class="date">
+          <div class="day">١٨</div>
+          <div class="mo" data-ar="حزيران" data-en="JUN">حزيران</div>
+        </div>
+        <div class="body">
+          <h4 data-ar="معرض الحرف اليدوية الكربلائية" data-en="Karbala traditional crafts fair">معرض الحرف اليدوية الكربلائية</h4>
+          <p data-ar="عرض و بيع لمنتجات الصناعات اليدوية و التراثية لأبناء المحافظة." data-en="Showcase and sale of local handicrafts and heritage products.">عرض و بيع لمنتجات الصناعات اليدوية و التراثية لأبناء المحافظة.</p>
+        </div>
+        <div class="meta">
+          <div class="time" data-ar="على مدار اليوم" data-en="ALL DAY">على مدار اليوم</div>
+          <div class="place" data-ar="ساحة الإمام علي" data-en="Imam Ali Square">ساحة الإمام علي</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CONTACT =================== -->
+<section id="contact" class="bg-night">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-ar="تواصل مع المحافظ" data-en="Contact the Governor">تواصل مع المحافظ</span>
+      <h2 class="section-title" data-ar="بابٌ مفتوح لكل مواطن" data-en="An open door to every citizen">بابٌ مفتوح لكل مواطن</h2>
+      <p class="section-sub" data-ar="رسالتك تُقرأ، ومقترحك يُدرَس، و شكواك تتابَع. نلتزم بالرد خلال ٧٢ ساعة عمل." data-en="Every message is read, every proposal considered, every complaint followed up. We commit to responding within 72 working hours.">رسالتك تُقرأ، ومقترحك يُدرَس، و شكواك تتابَع. نلتزم بالرد خلال ٧٢ ساعة عمل.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="contact-form reveal" onsubmit="event.preventDefault(); this.querySelector('button').textContent='✓ تم الإرسال';">
+        <div class="field">
+          <label data-ar="الاسم الكامل" data-en="FULL NAME">الاسم الكامل</label>
+          <input type="text" required />
+        </div>
+        <div class="field">
+          <label data-ar="البريد الإلكتروني" data-en="EMAIL">البريد الإلكتروني</label>
+          <input type="email" required />
+        </div>
+        <div class="field">
+          <label data-ar="الموضوع" data-en="SUBJECT">الموضوع</label>
+          <input type="text" />
+        </div>
+        <div class="field">
+          <label data-ar="الرسالة" data-en="MESSAGE">الرسالة</label>
+          <textarea required></textarea>
+        </div>
+        <button type="submit" class="btn primary" style="align-self:flex-start;">
+          <span data-ar="إرسال الرسالة" data-en="SEND MESSAGE">إرسال الرسالة</span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+
+      <aside class="contact-info reveal delay-1">
+        <h3 data-ar="معلومات الاتصال" data-en="Contact details">معلومات الاتصال</h3>
+        <div class="info-row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-7h6v7"/></svg></div>
+          <div>
+            <div class="lab" data-ar="العنوان" data-en="ADDRESS">العنوان</div>
+            <div class="val" data-ar="ديوان محافظة كربلاء المقدسة، شارع المحافظة، كربلاء، العراق" data-en="Governorate Diwan, Al-Muhafaza St., Karbala, Iraq">ديوان محافظة كربلاء المقدسة، شارع المحافظة، كربلاء، العراق</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92V21a1 1 0 0 1-1.1 1A19 19 0 0 1 2 4.1 1 1 0 0 1 3 3h4.1a1 1 0 0 1 1 .75l1 4a1 1 0 0 1-.27 1L7.2 10.2a16 16 0 0 0 6.6 6.6l1.45-1.62a1 1 0 0 1 1-.27l4 1a1 1 0 0 1 .75 1z"/></svg></div>
+          <div>
+            <div class="lab" data-ar="الهاتف" data-en="PHONE">الهاتف</div>
+            <div class="val mono">+964 32 311 9000</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 7 9-7"/></svg></div>
+          <div>
+            <div class="lab" data-ar="البريد" data-en="EMAIL">البريد</div>
+            <div class="val mono">info@karbala.gov.example</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div>
+            <div class="lab" data-ar="ساعات العمل" data-en="HOURS">ساعات العمل</div>
+            <div class="val" data-ar="الأحد — الخميس · ٠٨:٣٠ — ١٤:٣٠" data-en="Sun — Thu · 08:30 — 14:30">الأحد — الخميس · ٠٨:٣٠ — ١٤:٣٠</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:14px;">
+          <span class="crest" style="width:52px;height:52px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold);">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" fill-opacity="0.5" stroke="currentColor" stroke-width="1"><path d="M12 2 L14 8 L20 8 L15 12 L17 18 L12 14 L7 18 L9 12 L4 8 L10 8 Z"/></svg>
+          </span>
+          <div style="font-family:var(--font-display);font-size:20px;color:var(--ivory);">
+            <span data-ar="محافظة كربلاء المقدسة" data-en="Karbala Governorate">محافظة كربلاء المقدسة</span>
+          </div>
+        </div>
+        <h4 data-ar="بوابة رسمية. خدمة دائمة." data-en="An official portal. A continuous service.">بوابة رسمية. خدمة دائمة.</h4>
+        <p data-ar="نعمل بكل شفافية لخدمة أبناء المحافظة و زوّارها، و لبناء غدٍ يليق بقدسية المكان و عراقة التاريخ." data-en="We serve our citizens and visitors with transparency, building a tomorrow worthy of this sacred land's heritage.">نعمل بكل شفافية لخدمة أبناء المحافظة و زوّارها، و لبناء غدٍ يليق بقدسية المكان و عراقة التاريخ.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5 data-ar="روابط سريعة" data-en="QUICK LINKS">روابط سريعة</h5>
+        <ul>
+          <li><a href="#about" data-ar="نبذة عن المحافظة" data-en="About">نبذة عن المحافظة</a></li>
+          <li><a href="#news" data-ar="الأخبار" data-en="News">الأخبار</a></li>
+          <li><a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a></li>
+          <li><a href="#tourism" data-ar="السياحة" data-en="Tourism">السياحة</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5 data-ar="خدمات" data-en="SERVICES">خدمات</h5>
+        <ul>
+          <li><a href="#services" data-ar="الأحوال المدنية" data-en="Civil Status">الأحوال المدنية</a></li>
+          <li><a href="#services" data-ar="تراخيص البناء" data-en="Building Permits">تراخيص البناء</a></li>
+          <li><a href="#services" data-ar="الشكاوى" data-en="Complaints">الشكاوى</a></li>
+          <li><a href="#services" data-ar="البيانات المفتوحة" data-en="Open Data">البيانات المفتوحة</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5 data-ar="تابعنا" data-en="FOLLOW">تابعنا</h5>
+        <div class="socials">
+          <a href="#" aria-label="x"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" aria-label="facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.07C22 6.48 17.52 2 12 2S2 6.48 2 12.07C2 17.1 5.66 21.27 10.44 22v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33V22C18.34 21.27 22 17.1 22 12.07z"/></svg></a>
+          <a href="#" aria-label="youtube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg></a>
+          <a href="#" aria-label="telegram"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a>
+        </div>
+        <h5 style="margin-top:32px;" data-ar="مركز الاتصال" data-en="HOTLINE">مركز الاتصال</h5>
+        <p style="font-family:var(--font-mono);color:var(--gold-bright);direction:ltr;font-size:18px;">139</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span data-ar="© ٢٠٢٦ محافظة كربلاء المقدسة. جميع الحقوق محفوظة." data-en="© 2026 Karbala Governorate. All rights reserved.">© ٢٠٢٦ محافظة كربلاء المقدسة. جميع الحقوق محفوظة.</span>
+      <span style="display:flex;gap:24px;">
+        <a href="#" data-ar="الخصوصية" data-en="Privacy">الخصوصية</a>
+        <a href="#" data-ar="الشروط" data-en="Terms">الشروط</a>
+        <a href="#" data-ar="إمكانية الوصول" data-en="Accessibility">إمكانية الوصول</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
